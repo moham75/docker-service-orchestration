@@ -1,4 +1,4 @@
-# 🐳 Docker Multi-Container Practice Project
+# 🐳 Docker Multi-Container Project
 
 ## 📌 Project Overview
 
