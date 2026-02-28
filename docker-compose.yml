@@ -1,0 +1,28 @@
+version: "3.8"
+
+services:
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: nginx
+    ports:
+      - "8080:80"
+    volumes:
+      - "D:/Docker/docker1/index.html:/usr/share/nginx/html/index.html:ro"
+    networks:
+      - linking
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    networks:
+      - linking
+
+networks:
+  linking:
+    driver: bridge
