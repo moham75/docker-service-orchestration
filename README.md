@@ -36,12 +36,4 @@ custom Docker network with persistent storage.
 -   Container Networking
 -   Environment Variables
 -   Service Orchestration with Docker Compose
--   Container Scaling (Bonus)
-
-------------------------------------------------------------------------
-
-## 🧠 Learning Outcome
-
-After completing this project, you should understand how to: - Deploy
-multiple services together - Persist database data - Connect containers
-via service names - Structure a clean Docker Compose setup
+  
